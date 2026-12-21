@@ -1,0 +1,18 @@
+# Gradle and build output
+.gradle/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local machine settings
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# Release artifacts and signing keys: never commit these
+*.apk
+*.aab
+*.jks
+*.keystore
