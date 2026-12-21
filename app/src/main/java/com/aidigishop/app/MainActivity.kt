@@ -386,7 +386,6 @@ fun RecoveryScreen(pins: PinService, onDone: () -> Unit) {
 }
 
 @Composable
-@Composable
 fun HomeScreen(db: AppDatabase, role: Role, onSale: () -> Unit, onProduct: () -> Unit, onKhata: () -> Unit, onLock: () -> Unit, onFeature: (String) -> Unit) {
     val scope = rememberCoroutineScope()
     val context = LocalContext.current
