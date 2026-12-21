@@ -810,7 +810,7 @@ private fun safeCalc(x:String):String {
                 val visible = role != Role.EMPLOYEE || (item.permission.isNotBlank() && prefs.getBoolean("allow_${item.permission}", false))
                 if (visible) {
                     Card(onClick = { open(item.route) }, modifier = Modifier.fillMaxWidth().padding(vertical = 3.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface), elevation = CardDefaults.cardElevation(defaultElevation = 1.dp)) {
-                        Row(Modifier.fillMaxWidth().padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
+                        Row(Modifier.fillMaxWidth().padding(12.dp), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
                             Text(item.icon, fontSize = 23.sp)
                             Spacer(Modifier.width(12.dp))
                             Column(Modifier.weight(1f)) {
