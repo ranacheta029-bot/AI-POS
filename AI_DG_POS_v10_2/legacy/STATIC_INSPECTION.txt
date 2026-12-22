@@ -1,0 +1,12 @@
+# Static inspection summary
+
+- HTML source size: 339,370 characters
+- IndexedDB API references: 3
+- Guardian references: 38
+- Barcode references: 3
+- Camera references: 8
+- Gmail references: 0
+- Biometric references: 0
+- Desktop references: 7
+
+Counts are keyword counts, not feature-completeness or runtime test results.

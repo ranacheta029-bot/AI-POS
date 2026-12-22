@@ -1,0 +1,194 @@
+{
+  "passed": 37,
+  "failed": 0,
+  "total": 37,
+  "consoleIssues": [],
+  "results": [
+    {
+      "name": "the POS page loads from the local shop server",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop bridge (window.Desktop) is present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first run shows shop setup",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first-run screen offers restoring a backup.txt from the old app",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "owner account is created and the recovery key is shown",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "owner is signed in to the shop server after setup",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "owner navigation shows Gmail Reports",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "owner navigation shows AI Guardian (renamed)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "owner navigation shows Encrypted Backups",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "owner navigation shows Biometric Sign-in",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sync status line reports the server connection",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop view is on by default in the desktop app",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop layout rules apply to the main area",
+      "ok": true,
+      "detail": "1500px"
+    },
+    {
+      "name": "owner sees the custom window list",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "help window opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "owner password confirmation window opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "a sale is synced to the server and the outbox empties",
+      "ok": true,
+      "detail": "events 0 -> 1"
+    },
+    {
+      "name": "settings offer 85 mm receipt paper",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Gmail Reports page shows the connect button and the 05:00 schedule",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "AI Guardian page shows the Isolation Forest models",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Encrypted Backups page renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "an encrypted backup is created on the server",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "restore drill passes (integrity and row counts match)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "virtual platform authenticator is attached",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "biometric sign-in is set up with the device key (WebAuthn + PRF)",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "the biometric credential is stored on the shop server",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "login screen offers fingerprint / face sign-in for the owner",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "biometric sign-in unlocks the vault and starts a webauthn session",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "staff member signs in with the password",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "staff session on the server has the staff role",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "staff cannot see Gmail, Backups, AI Guardian or custom owner windows",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "staff can open Biometric Sign-in",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "server refuses owner endpoints to staff (HTTP 403)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "POS shows the camera and USB scanner panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "barcode lookup answers offline without breaking the POS",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "a vault made by this build passes the backup check used by restore",
+      "ok": true,
+      "detail": "true"
+    },
+    {
+      "name": "no JavaScript errors in the POS console",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "finishedAt": "2026-12-22T11:22:18.783Z"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "ai-dg-pos",
+  "version": "10.2.0",
+  "description": "AI DG POS - v10.2 development candidate with central stock POS integration and configurable LAN TLS",
+  "private": true,
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server/start.js",
+    "test": "node --test \"tests/unit/*.test.js\" \"tests/integration/*.test.js\" \"tests/security/*.test.js\"",
+    "test:unit": "node --test \"tests/unit/*.test.js\"",
+    "test:integration": "node --test \"tests/integration/*.test.js\"",
+    "test:security": "node --test \"tests/security/*.test.js\"",
+    "loadtest": "node tests/load/loadtest.js",
+    "desktop": "electron desktop/main.js",
+    "test:desktop": "electron tests/electron/smoke.js",
+    "vendor": "node scripts/vendor.js",
+    "icons": "node scripts/make-icons.js",
+    "test:desktop:linux": "xvfb-run -a electron --no-sandbox tests/electron/smoke.js",
+    "test:restore-desktop": "electron tests/electron/restore-v9.js",
+    "test:restore-desktop:linux": "xvfb-run -a electron --no-sandbox tests/electron/restore-v9.js"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@simplewebauthn/server": "^14.2.1",
+    "express": "^5.3.0",
+    "helmet": "^8.3.1",
+    "nodemailer": "^7.0.13",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "autocannon": "^9.0.0",
+    "electron": "^45.8.2",
+    "html5-qrcode": "^2.3.9",
+    "jsbarcode": "^3.12.3",
+    "sharp": "^0.35.6"
+  }
+}

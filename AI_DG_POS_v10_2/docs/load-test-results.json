@@ -1,0 +1,64 @@
+{
+  "generatedAt": "2026-12-22T06:29:57.480Z",
+  "machine": {
+    "cpus": 1,
+    "cpuModel": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "memoryMB": 3992,
+    "node": "v22.24.0",
+    "platform": "linux 6.18.44-fc-v4990"
+  },
+  "terminals": 25,
+  "sessionSetupSeconds": 5.7,
+  "scenarios": [
+    {
+      "scenario": "authenticated reads (GET /api/auth/me)",
+      "seconds": 10.04,
+      "connections": 25,
+      "requestsPerSecond": 2168,
+      "requestsTotal": 21672,
+      "latencyMs": {
+        "p50": 10,
+        "p90": 19,
+        "p99": 36,
+        "max": 268
+      },
+      "http2xx": 21672,
+      "non2xx": 0,
+      "socketErrors": 0,
+      "timeouts": 0
+    },
+    {
+      "scenario": "sales posted by terminals (POST /api/events)",
+      "seconds": 20.01,
+      "connections": 25,
+      "requestsPerSecond": 857,
+      "requestsTotal": 17131,
+      "latencyMs": {
+        "p50": 22,
+        "p90": 57,
+        "p99": 82,
+        "max": 512
+      },
+      "http2xx": 17131,
+      "non2xx": 0,
+      "socketErrors": 0,
+      "timeouts": 0
+    }
+  ],
+  "server": {
+    "dayEvents": 17156,
+    "salesInReport": 17156,
+    "decryptMs": 356,
+    "reportMs": 159.7,
+    "storedEvents": 17156,
+    "incidentsRaised": 73,
+    "databaseKB": 5820,
+    "walKB": 4056
+  },
+  "capacity": {
+    "salesPerSecondSustained": 857,
+    "salesPerDayAtThatRate": 74005920,
+    "multipleOfTwoThousandCustomersPerDay": 37003,
+    "note": "Synthetic bursts from every terminal at once. A shop of 2,000 customers a day averages well under one sale per second."
+  }
+}

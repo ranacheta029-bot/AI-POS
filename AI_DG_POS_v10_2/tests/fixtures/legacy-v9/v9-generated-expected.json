@@ -1,0 +1,24 @@
+{
+  "shop": "Fixture Mobile Hub",
+  "employees": 2,
+  "owners": 1,
+  "products": 3,
+  "productUnits": 65,
+  "productCostValue": 16540,
+  "productSaleValue": 32000,
+  "customers": 3,
+  "suppliers": 2,
+  "usedPhonePurchases": 1,
+  "purchases": 1,
+  "sales": 3,
+  "salesTotal": 42900,
+  "expenses": 1,
+  "expensesTotal": 15000,
+  "paperMm": 80,
+  "seq": 12,
+  "duplicates": {
+    "customers": [
+      "5"
+    ]
+  }
+}

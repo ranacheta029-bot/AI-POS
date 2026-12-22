@@ -1,0 +1,89 @@
+{
+  "passed": 16,
+  "failed": 0,
+  "total": 16,
+  "results": [
+    {
+      "name": "an empty install shows the first-run screen",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the first-run screen offers restoring the old app backup",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the v9 backup opens with the Owner password",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the restore check reports the v9 numbers",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the repeated customer id is reported, not removed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the verified backup is written to this device",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after the restore the sign-in screen is shown",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the Owner signs in with the restored password",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the live app shows the same numbers as the v9 snapshot",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "a second restore is refused while shop data exists",
+      "ok": true,
+      "detail": "device-has-data"
+    },
+    {
+      "name": "the refused restore leaves the existing data untouched",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the vault written by the restore is exactly the verified backup",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "an interrupted restore is rolled back on the next start",
+      "ok": true,
+      "detail": "state=rolled-back"
+    },
+    {
+      "name": "the Owner is told that the previous data was put back",
+      "ok": true,
+      "detail": "A restore was interrupted, so your previous data was put back. Restore the backu"
+    },
+    {
+      "name": "the page is usable after the rollback",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no JavaScript errors in the page console",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "consoleIssues": [],
+  "finishedAt": "2026-12-22T11:13:05.961Z"
+}
